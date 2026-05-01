@@ -1,0 +1,8 @@
+# Core Agent Server (includes agent-framework as dependency)
+azure-ai-agentserver-agentframework==1.0.0b16
+
+# Azure Identity for Foundry authentication
+azure-identity
+
+# Environment variables
+python-dotenv
